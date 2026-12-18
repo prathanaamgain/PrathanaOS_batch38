@@ -14,3 +14,13 @@ task5alive
 test
 user
 firstday/firstday
+*.o
+*.i
+*.s
+task5
+question1a
+question1a_final
+question1b
+question1c
+questiona.i
+return
